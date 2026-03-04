@@ -1,0 +1,286 @@
+/* src/styles/pages/movimientos.css */
+.movimientos {
+  padding: var(--spacing-lg);
+}
+
+.movimientos-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: var(--spacing-xl);
+}
+
+.movimientos-title {
+  font-size: var(--font-size-3xl);
+  font-weight: 700;
+  color: var(--color-text-primary);
+}
+
+/* Barra de filtros */
+.movimientos-filters {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--spacing-md);
+  background-color: var(--color-bg-primary);
+  padding: var(--spacing-lg);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  margin-bottom: var(--spacing-xl);
+}
+
+.movimientos-filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-xs);
+}
+
+.movimientos-filter-label {
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-text-secondary);
+}
+
+.movimientos-filter-input {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  font-size: var(--font-size-sm);
+  transition: all var(--transition-fast);
+}
+
+.movimientos-filter-input:focus {
+  outline: none;
+  border-color: var(--color-primary-500);
+  box-shadow: 0 0 0 3px var(--color-primary-100);
+}
+
+.movimientos-filter-select {
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  font-size: var(--font-size-sm);
+  background-color: white;
+  cursor: pointer;
+}
+
+/* Estadísticas rápidas */
+.movimientos-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-xl);
+}
+
+.movimientos-stat {
+  background-color: var(--color-bg-primary);
+  padding: var(--spacing-md);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  text-align: center;
+}
+
+.movimientos-stat-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.movimientos-stat-value {
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+}
+
+.movimientos-stat-value.entradas {
+  color: var(--color-primary-600);
+}
+
+.movimientos-stat-value.salidas {
+  color: var(--color-danger);
+}
+
+/* Formulario de movimiento */
+.movimientos-form {
+  background-color: var(--color-bg-primary);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-xl);
+  margin-bottom: var(--spacing-xl);
+  box-shadow: var(--shadow-md);
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.movimientos-form-title {
+  font-size: var(--font-size-xl);
+  font-weight: 600;
+  margin-bottom: var(--spacing-lg);
+  color: var(--color-text-primary);
+}
+
+.movimientos-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--spacing-md);
+}
+
+.movimientos-form-group {
+  margin-bottom: var(--spacing-md);
+}
+
+.movimientos-form-label {
+  display: block;
+  font-size: var(--font-size-sm);
+  font-weight: 500;
+  color: var(--color-text-primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.movimientos-form-input {
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  font-size: var(--font-size-md);
+  transition: all var(--transition-fast);
+}
+
+.movimientos-form-input:focus {
+  outline: none;
+  border-color: var(--color-primary-500);
+  box-shadow: 0 0 0 3px var(--color-primary-100);
+}
+
+.movimientos-form-select {
+  width: 100%;
+  padding: var(--spacing-sm) var(--spacing-md);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  font-size: var(--font-size-md);
+  background-color: white;
+  cursor: pointer;
+}
+
+.movimientos-form-info {
+  background-color: #dbeafe;
+  color: #1e40af;
+  padding: var(--spacing-md);
+  border-radius: var(--radius-lg);
+  margin-top: var(--spacing-md);
+  font-size: var(--font-size-sm);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.movimientos-form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-lg);
+}
+
+/* Tabla de movimientos */
+.movimientos-table {
+  background-color: var(--color-bg-primary);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.movimientos-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.movimientos-table th {
+  background-color: var(--color-primary-600);
+  color: white;
+  padding: var(--spacing-md) var(--spacing-lg);
+  text-align: left;
+  font-weight: 600;
+  font-size: var(--font-size-sm);
+}
+
+.movimientos-table td {
+  padding: var(--spacing-md) var(--spacing-lg);
+  border-bottom: 1px solid var(--color-border);
+  font-size: var(--font-size-sm);
+}
+
+.movimientos-table tbody tr:hover {
+  background-color: var(--color-bg-secondary);
+}
+
+/* Badges para tipo de movimiento */
+.movimiento-badge {
+  display: inline-block;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+}
+
+.movimiento-badge-entrada {
+  background-color: #dcfce7;
+  color: var(--color-primary-700);
+}
+
+.movimiento-badge-salida {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.movimiento-cantidad {
+  font-weight: 600;
+}
+
+.movimiento-cantidad.entrada {
+  color: var(--color-primary-600);
+}
+
+.movimiento-cantidad.salida {
+  color: var(--color-danger);
+}
+
+.movimiento-nota {
+  max-width: 200px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  color: var(--color-text-secondary);
+  font-size: var(--font-size-xs);
+}
+
+.movimientos-empty {
+  text-align: center;
+  padding: var(--spacing-2xl);
+  color: var(--color-text-tertiary);
+  font-size: var(--font-size-md);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .movimientos-filters {
+    grid-template-columns: 1fr;
+  }
+  
+  .movimientos-stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  
+  .movimientos-form-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .movimientos-table {
+    overflow-x: auto;
+  }
+  
+  .movimientos-table table {
+    min-width: 800px;
+  }
+}
+
+@media (max-width: 480px) {
+  .movimientos-stats {
+    grid-template-columns: 1fr;
+  }
+}

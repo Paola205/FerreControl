@@ -1,0 +1,51 @@
+/* src/styles/components/badges.css */
+.badge {
+  display: inline-block;
+  padding: var(--spacing-xs) var(--spacing-sm);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-xs);
+  font-weight: 600;
+  text-align: center;
+}
+
+.badge-success {
+  background-color: #dcfce7;
+  color: var(--color-primary-700);
+}
+
+.badge-warning {
+  background-color: #ffedd5;
+  color: #9a3412;
+}
+
+.badge-danger {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
+
+.badge-info {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+/* Stock indicators */
+.stock-normal {
+  composes: badge badge-success;
+}
+
+.stock-bajo {
+  composes: badge badge-warning;
+}
+
+.stock-critico {
+  composes: badge badge-danger;
+}
+
+/* Movement indicators */
+.movement-entrada {
+  composes: badge badge-success;
+}
+
+.movement-salida {
+  composes: badge badge-danger;
+}

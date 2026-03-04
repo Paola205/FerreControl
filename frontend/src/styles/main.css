@@ -1,0 +1,21 @@
+/* src/styles/main.css */
+@import './global/variables.css';
+@import './global/reset.css';
+@import './global/typography.css';
+@import './global/animations.css';
+@import './components/buttons.css';
+@import './components/cards.css';
+@import './components/forms.css';
+@import './components/tables.css';
+@import './components/badges.css';
+@import './components/alerts.css';
+@import './components/navbar.css';
+@import './pages/dashboard.css';
+@import './pages/inventario.css';
+@import './pages/proveedores.css';
+@import './pages/movimientos.css';
+@import './pages/categorias.css';
+@import './pages/reportes.css';
+
+/* Tailwind v4 - nueva sintaxis */
+@import "tailwindcss";

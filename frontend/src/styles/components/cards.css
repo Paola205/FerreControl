@@ -1,0 +1,100 @@
+/* src/styles/components/cards.css */
+.card {
+  background-color: var(--color-bg-primary);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-md);
+  overflow: hidden;
+  transition: box-shadow var(--transition-normal);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+.card-header {
+  padding: var(--spacing-lg);
+  border-bottom: 1px solid var(--color-border);
+  font-weight: 600;
+}
+
+.card-body {
+  padding: var(--spacing-lg);
+}
+
+.card-footer {
+  padding: var(--spacing-lg);
+  border-top: 1px solid var(--color-border);
+  background-color: var(--color-bg-secondary);
+}
+
+/* Metric Cards */
+.metric-card {
+  background-color: var(--color-bg-primary);
+  border-radius: var(--radius-xl);
+  padding: var(--spacing-lg);
+  box-shadow: var(--shadow-md);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.metric-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: var(--font-size-xl);
+}
+
+.metric-icon-blue {
+  background-color: #dbeafe;
+  color: #2563eb;
+}
+
+.metric-icon-orange {
+  background-color: #ffedd5;
+  color: #ea580c;
+}
+
+.metric-icon-green {
+  background-color: #dcfce7;
+  color: var(--color-primary-600);
+}
+
+.metric-icon-purple {
+  background-color: #f3e8ff;
+  color: #9333ea;
+}
+
+.metric-info {
+  flex: 1;
+}
+
+.metric-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.metric-value {
+  font-size: var(--font-size-2xl);
+  font-weight: 700;
+}
+
+.metric-value-blue {
+  color: #2563eb;
+}
+
+.metric-value-orange {
+  color: #ea580c;
+}
+
+.metric-value-green {
+  color: var(--color-primary-600);
+}
+
+.metric-value-purple {
+  color: #9333ea;
+}

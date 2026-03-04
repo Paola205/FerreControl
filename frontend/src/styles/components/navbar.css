@@ -1,0 +1,131 @@
+/* src/styles/components/navbar.css */
+.navbar {
+  background: linear-gradient(to right, var(--color-primary-700), var(--color-primary-800));
+  color: white;
+  box-shadow: var(--shadow-lg);
+  position: sticky;
+  top: 0;
+  z-index: var(--z-sticky);
+}
+
+.navbar-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-lg);
+}
+
+.navbar-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 64px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+}
+
+.navbar-menu {
+  display: flex;
+  gap: var(--spacing-xs);
+}
+
+.navbar-link {
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-fast);
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.navbar-link:hover {
+  background-color: var(--color-primary-600);
+}
+
+.navbar-link.active {
+  background-color: var(--color-primary-900);
+  box-shadow: inset 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.navbar-notification {
+  position: relative;
+  padding: var(--spacing-sm);
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.navbar-notification:hover {
+  background-color: var(--color-primary-600);
+}
+
+.notification-badge {
+  position: absolute;
+  top: 4px;
+  right: 4px;
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-danger);
+  border-radius: 50%;
+}
+
+.navbar-user {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.user-avatar {
+  width: 32px;
+  height: 32px;
+  background-color: var(--color-primary-500);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Mobile menu */
+.navbar-mobile-button {
+  display: none;
+  padding: var(--spacing-sm);
+  border-radius: var(--radius-lg);
+}
+
+.navbar-mobile-button:hover {
+  background-color: var(--color-primary-600);
+}
+
+@media (max-width: 768px) {
+  .navbar-menu {
+    display: none;
+  }
+  
+  .navbar-mobile-button {
+    display: block;
+  }
+  
+  .navbar-menu-mobile {
+    display: block;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    right: 0;
+    background-color: var(--color-primary-700);
+    padding: var(--spacing-md);
+  }
+  
+  .navbar-menu-mobile .navbar-link {
+    margin-bottom: var(--spacing-xs);
+  }
+}
